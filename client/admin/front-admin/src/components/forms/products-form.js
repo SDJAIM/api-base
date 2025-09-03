@@ -2,11 +2,11 @@ import isEqual from 'lodash-es/isEqual'
 import { store } from '../../redux/store.js'
 import { refreshTable } from '../../redux/crud-slice.js'
 
-class PromotersForm extends HTMLElement {
+class ProductsForm extends HTMLElement {
   constructor () {
     super()
     this.shadow = this.attachShadow({ mode: 'open' })
-    this.endpoint = '/api/admin/promoters'
+    this.endpoint = '/api/admin/products'
     this.unsubscribe = null
     this.formElementData = null
   }
@@ -463,4 +463,4 @@ class PromotersForm extends HTMLElement {
   }
 }
 
-customElements.define('promoters-form-component', PromotersForm)
+customElements.define('products-form-component', ProductsForm)

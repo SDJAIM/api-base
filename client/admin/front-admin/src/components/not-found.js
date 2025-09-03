@@ -135,7 +135,7 @@ class NotFound extends HTMLElement {
             <div class="error-code">${this.data.code}</div>
             <h1 class="title">${this.data.title}</h1>
             <p class="subtitle">${this.data.description}</p>
-            <a href="http://dev-youthing.com/" class="btn-home">${this.data.buttonText}</a>
+            <a href="dev-apibase.com/" class="btn-home">${this.data.buttonText}</a>
           </div>
         </div>
         

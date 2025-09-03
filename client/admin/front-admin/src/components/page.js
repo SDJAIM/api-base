@@ -22,9 +22,9 @@ class PageComponent extends HTMLElement {
   async getTemplate (path) {
     const routes = {
       '/admin/usuarios': 'users.html',
-      '/admin/categorias-de-eventos': 'event-categories.html',
-      '/admin/promotores': 'promoters.html',
-      // '/admin/bots': 'bots.html'
+      '/admin/idiomas': 'languages.html',
+      '/admin/municipios': 'towns.html',
+      '/admin/productos': 'products.html'
     }
 
     const filename = routes[path] || '404.html'
